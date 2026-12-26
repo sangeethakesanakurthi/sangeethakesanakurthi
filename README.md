@@ -71,7 +71,7 @@ A fashion marketplace featuring a Buyer Protection and Dispute Management System
 
 A responsive portfolio showcasing my introduction, technical skills, projects, and contact information.
 
-🔗 [View My Live Portfolio](https://sangeetha-portfolio-lilac.vercel.app/)
+🔗 [View My Live Portfolio](sangeetha-portfolio-rtyu.vercel.app)
 
 💻 [View Portfolio Source Code](https://github.com/sangeethakesanakurthi/sangeetha-portfolio)
 
